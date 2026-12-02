@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>{{titulo}}</title>
+<meta name="description" content="{{descricao}}">
+<meta name="theme-color" content="#17142a">
+<meta name="color-scheme" content="dark">
+{{noindex}}
+{{canonico}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{nome}}">
+<meta property="og:title" content="{{titulo}}">
+<meta property="og:description" content="{{descricao}}">
+<meta property="og:locale" content="pt_BR">
+{{og_url}}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/site.css">
+<script src="/js/site.js" defer></script>
+</head>
+<body class="{{classe}}">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="miolo topo-linha">
+    <a class="marca" href="/" aria-label="{{nome}}, página inicial"><span class="marca-lua" aria-hidden="true"></span>{{nome}}</a>
+    <nav aria-label="Principal"><ul class="menu">{{menu}}</ul></nav>
+  </div>
+</header>
+<main id="conteudo">
+{{conteudo}}
+</main>
+<footer class="rodape">
+  <div class="miolo">
+    <p class="rodape-frase">Ninguém está com pressa aqui.</p>
+    <p class="rodape-pequeno">{{nome}} é uma comunidade independente. Este site é estático e não coleta dados de ninguém.
+      Código do <a href="{{repo_site}}" rel="noopener">site</a> e do <a href="{{repo_projeto}}" rel="noopener">projeto</a> no GitHub.</p>
+  </div>
+</footer>
+</body>
+</html>

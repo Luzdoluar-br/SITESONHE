@@ -1,0 +1,61 @@
+<!--pagina {"rota":"/suburbio/","titulo":"O Subúrbio","descricao":"O mundo de Minecraft Bedrock do SONHE: um survival semi-anárquico de exploração e uma biblioteca de construções de subúrbio feita por um gerador próprio. Estado, imagens e lista das estruturas.","menu":"Subúrbio"}-->
+<section class="cabecalho-pagina">
+  <div class="miolo estreito">
+    <h1>O Subúrbio</h1>
+    <p class="lide">O primeiro ambiente do SONHE: ruas vazias, casas de fim de tarde, postes acesos sem ninguém embaixo.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo estreito">
+    <p class="aviso"><strong>Entrega parcial: {{@total}} estruturas.</strong> <strong>Nada foi testado dentro do Minecraft ainda.</strong> As imagens abaixo vêm do renderizador de conferência do gerador: são aproximações, <strong>não prints do jogo</strong>. Todas as fichas estão como <em>pendente</em>: nada foi aprovado.</p>
+    <h2>O mundo</h2>
+    <p>O SONHE é um <strong>survival semi-anárquico de exploração</strong>. Há liberdade real e limites reais: PvP livre, roubo e traição permitidos, destruição permitida <strong>fora das áreas protegidas</strong>. A Primeira Passagem, o Trecho Registrado do Subúrbio e toda estrutura de Passagem são intocáveis. Veja as <a href="/regras/">regras completas</a>.</p>
+    <p>O mundo ainda <strong>não está aberto</strong>. Enquanto isso, o Discord funciona por conta própria.</p>
+  </div>
+</section>
+
+<section class="secao secao-faixa">
+  <div class="miolo">
+    <h2>A biblioteca de estruturas</h2>
+    <p>Um programa em Python gera cada construção em um arquivo <code>.mcstructure</code> (o formato do Minecraft Bedrock), com uma ficha em texto e metadados em JSON. A meta é de 300 estruturas em 11 categorias; hoje há {{@total}}.</p>
+    {{@catalogo_categorias}}
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo">
+    <h2>Imagens de conferência</h2>
+    {{@galeria}}
+  </div>
+</section>
+
+<section class="secao secao-faixa">
+  <div class="miolo">
+    <h2>As estruturas prontas</h2>
+    <p class="filtro"><label for="filtro-estruturas">Filtrar por nome, código ou categoria</label>
+      <input id="filtro-estruturas" type="search" data-filtro="filtravel" autocomplete="off" placeholder="casa, poste, SHOP..."></p>
+    {{@catalogo_lista}}
+    <p class="nota">Orientação oficial: <strong>frente = norte</strong>, com origem no canto noroeste. Cada estrutura leva uma placa de identificação.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo estreito">
+    <h2>Limitações conhecidas</h2>
+    <ul class="lista">
+      <li>Faltam <strong>277 estruturas</strong>. As categorias de instituições, espaços públicos, mobiliário, vegetação e complementos ainda estão vazias.</li>
+      <li><strong>Camas simuladas</strong> (com lã), <strong>alçapões só fechados</strong> e <strong>sem estandartes, cabeças ou baús com conteúdo</strong>.</li>
+      <li>O renderizador usa texturas oficiais, mas é aproximação: cores como folhas, cobre e lã podem parecer mais cinza de longe.</li>
+      <li>Só uma amostra foi vista com atenção em render. O restante passou nas validações automáticas, sem revisão do responsável.</li>
+      <li>O catálogo depende da Script API estável 2.0.0 do Minecraft e carrega por <code>structure load</code>, que exige a área carregada.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao secao-faixa">
+  <div class="miolo estreito">
+    <h2>Baixar e testar</h2>
+    <p>Os arquivos importáveis (<code>SONHE_SUBURBIO.mcaddon</code>, a biblioteca com o catálogo, e <code>SONHE_SUBURBIO_GALERIA.mcworld</code>, um mundo plano que se constrói sozinho) ficam no <a href="{{repo_projeto}}/tree/main/ENTREGAS" rel="noopener">repositório do projeto</a>, junto do manual de instalação no Android. Quem testar no jogo ajuda muito: conte o que viu no Discord.</p>
+  </div>
+</section>

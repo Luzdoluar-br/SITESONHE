@@ -1,0 +1,360 @@
+{
+ "meta": 300,
+ "atual": 23,
+ "categorias": [
+  {
+   "nome": "RESIDÊNCIAS",
+   "atual": 4,
+   "meta": 45
+  },
+  {
+   "nome": "COMÉRCIOS",
+   "atual": 1,
+   "meta": 25
+  },
+  {
+   "nome": "INSTITUIÇÕES",
+   "atual": 0,
+   "meta": 15
+  },
+  {
+   "nome": "ESPAÇOS PÚBLICOS",
+   "atual": 0,
+   "meta": 20
+  },
+  {
+   "nome": "INFRAESTRUTURA URBANA",
+   "atual": 4,
+   "meta": 35
+  },
+  {
+   "nome": "ILUMINAÇÃO E SINALIZAÇÃO",
+   "atual": 6,
+   "meta": 20
+  },
+  {
+   "nome": "ELEMENTOS ARQUITETÔNICOS",
+   "atual": 4,
+   "meta": 35
+  },
+  {
+   "nome": "MOBILIÁRIO URBANO",
+   "atual": 0,
+   "meta": 25
+  },
+  {
+   "nome": "VEGETAÇÃO",
+   "atual": 0,
+   "meta": 35
+  },
+  {
+   "nome": "ELEMENTOS COMPLEMENTARES",
+   "atual": 0,
+   "meta": 15
+  },
+  {
+   "nome": "ESTRUTURAS ESPECIAIS",
+   "atual": 4,
+   "meta": 30
+  }
+ ],
+ "estruturas": [
+  {
+   "id": "HOUSE_001",
+   "nome": "Residência familiar de dois andares",
+   "categoria": "RESIDÊNCIAS",
+   "subcategoria": "Sobrado familiar",
+   "uso": "COMPLETA",
+   "x": 26,
+   "y": 13,
+   "z": 30,
+   "blocos": 1703
+  },
+  {
+   "id": "HOUSE_002",
+   "nome": "Casa térrea de esquina azul-pálido",
+   "categoria": "RESIDÊNCIAS",
+   "subcategoria": "Casa térrea",
+   "uso": "COMPLETA",
+   "x": 26,
+   "y": 14,
+   "z": 28,
+   "blocos": 1021
+  },
+  {
+   "id": "HOUSE_024",
+   "nome": "Casa cubo branco com balanço sobre a entrada",
+   "categoria": "RESIDÊNCIAS",
+   "subcategoria": "Residência moderna",
+   "uso": "COMPLETA",
+   "x": 32,
+   "y": 12,
+   "z": 34,
+   "blocos": 2409
+  },
+  {
+   "id": "HOUSE_025",
+   "nome": "Casa-pátio de concreto e madeira clara",
+   "categoria": "RESIDÊNCIAS",
+   "subcategoria": "Residência moderna",
+   "uso": "COMPLETA",
+   "x": 36,
+   "y": 12,
+   "z": 34,
+   "blocos": 2650
+  },
+  {
+   "id": "SHOP_001",
+   "nome": "Mercadinho do Seu Zé",
+   "categoria": "COMÉRCIOS",
+   "subcategoria": "Mercadinho",
+   "uso": "COMPLETA",
+   "x": 30,
+   "y": 13,
+   "z": 26,
+   "blocos": 2288
+  },
+  {
+   "id": "INFRA_001",
+   "nome": "Rua local reta de mão dupla (leste-oeste)",
+   "categoria": "INFRAESTRUTURA URBANA",
+   "subcategoria": "Trecho de rua",
+   "uso": "MODULAR",
+   "x": 16,
+   "y": 6,
+   "z": 16,
+   "blocos": 127
+  },
+  {
+   "id": "INFRA_006",
+   "nome": "Cruzamento em X com faixas de pedestres",
+   "categoria": "INFRAESTRUTURA URBANA",
+   "subcategoria": "Cruzamento",
+   "uso": "MODULAR",
+   "x": 16,
+   "y": 2,
+   "z": 16,
+   "blocos": 44
+  },
+  {
+   "id": "INFRA_007",
+   "nome": "Cruzamento em T (ramal para o sul)",
+   "categoria": "INFRAESTRUTURA URBANA",
+   "subcategoria": "Cruzamento",
+   "uso": "MODULAR",
+   "x": 16,
+   "y": 2,
+   "z": 16,
+   "blocos": 73
+  },
+  {
+   "id": "INFRA_008",
+   "nome": "Esquina em L com rampa",
+   "categoria": "INFRAESTRUTURA URBANA",
+   "subcategoria": "Esquina",
+   "uso": "MODULAR",
+   "x": 16,
+   "y": 2,
+   "z": 16,
+   "blocos": 102
+  },
+  {
+   "id": "LIGHT_001",
+   "nome": "Poste pescoço de ganso de ferro fundido",
+   "categoria": "ILUMINAÇÃO E SINALIZAÇÃO",
+   "subcategoria": "Poste de rua",
+   "uso": "INDIVIDUAL",
+   "x": 7,
+   "y": 12,
+   "z": 7,
+   "blocos": 24
+  },
+  {
+   "id": "LIGHT_002",
+   "nome": "Poste clássico de lanterna em madeira",
+   "categoria": "ILUMINAÇÃO E SINALIZAÇÃO",
+   "subcategoria": "Poste de rua",
+   "uso": "INDIVIDUAL",
+   "x": 7,
+   "y": 12,
+   "z": 7,
+   "blocos": 36
+  },
+  {
+   "id": "LIGHT_003",
+   "nome": "Poste duplo de carvalho escuro",
+   "categoria": "ILUMINAÇÃO E SINALIZAÇÃO",
+   "subcategoria": "Poste de rua",
+   "uso": "INDIVIDUAL",
+   "x": 11,
+   "y": 11,
+   "z": 7,
+   "blocos": 31
+  },
+  {
+   "id": "LIGHT_004",
+   "nome": "Poste de concreto moderno com sensor ao contrário",
+   "categoria": "ILUMINAÇÃO E SINALIZAÇÃO",
+   "subcategoria": "Poste de rua",
+   "uso": "INDIVIDUAL",
+   "x": 9,
+   "y": 11,
+   "z": 7,
+   "blocos": 25
+  },
+  {
+   "id": "LIGHT_005",
+   "nome": "Balizadores de jardim ao longo do caminho",
+   "categoria": "ILUMINAÇÃO E SINALIZAÇÃO",
+   "subcategoria": "Luminária baixa",
+   "uso": "AMBIENTAL",
+   "x": 9,
+   "y": 4,
+   "z": 9,
+   "blocos": 20
+  },
+  {
+   "id": "LIGHT_006",
+   "nome": "Poste de madeira com fiação e transformador",
+   "categoria": "ILUMINAÇÃO E SINALIZAÇÃO",
+   "subcategoria": "Poste com fiação",
+   "uso": "INDIVIDUAL",
+   "x": 11,
+   "y": 13,
+   "z": 7,
+   "blocos": 48
+  },
+  {
+   "id": "ARCH_001",
+   "nome": "Muro de tijolo com pilares",
+   "categoria": "ELEMENTOS ARQUITETÔNICOS",
+   "subcategoria": "Muro",
+   "uso": "MODULAR",
+   "x": 20,
+   "y": 12,
+   "z": 8,
+   "blocos": 329
+  },
+  {
+   "id": "ARCH_002",
+   "nome": "Muro de reboco com cobertura de telha",
+   "categoria": "ELEMENTOS ARQUITETÔNICOS",
+   "subcategoria": "Muro",
+   "uso": "MODULAR",
+   "x": 22,
+   "y": 7,
+   "z": 8,
+   "blocos": 241
+  },
+  {
+   "id": "ARCH_003",
+   "nome": "Muro de pedra seca com passadiço",
+   "categoria": "ELEMENTOS ARQUITETÔNICOS",
+   "subcategoria": "Muro",
+   "uso": "MODULAR",
+   "x": 20,
+   "y": 9,
+   "z": 9,
+   "blocos": 284
+  },
+  {
+   "id": "ARCH_004",
+   "nome": "Muro de cobogó",
+   "categoria": "ELEMENTOS ARQUITETÔNICOS",
+   "subcategoria": "Muro",
+   "uso": "MODULAR",
+   "x": 20,
+   "y": 7,
+   "z": 8,
+   "blocos": 206
+  },
+  {
+   "id": "SPEC_001",
+   "nome": "Sobrado abandonado de luz acesa",
+   "categoria": "ESTRUTURAS ESPECIAIS",
+   "subcategoria": "Casa abandonada",
+   "uso": "COMPLETA",
+   "x": 30,
+   "y": 13,
+   "z": 30,
+   "blocos": 1976
+  },
+  {
+   "id": "SPEC_002",
+   "nome": "Casa de varanda esquecida",
+   "categoria": "ESTRUTURAS ESPECIAIS",
+   "subcategoria": "Casa abandonada",
+   "uso": "COMPLETA",
+   "x": 30,
+   "y": 14,
+   "z": 28,
+   "blocos": 1671
+  },
+  {
+   "id": "SPEC_003",
+   "nome": "Chalé de madeira sob lençóis",
+   "categoria": "ESTRUTURAS ESPECIAIS",
+   "subcategoria": "Casa abandonada",
+   "uso": "COMPLETA",
+   "x": 28,
+   "y": 15,
+   "z": 28,
+   "blocos": 1702
+  },
+  {
+   "id": "SPEC_004",
+   "nome": "Bangalô rosa e o carro sob o lençol",
+   "categoria": "ESTRUTURAS ESPECIAIS",
+   "subcategoria": "Casa abandonada",
+   "uso": "COMPLETA",
+   "x": 34,
+   "y": 10,
+   "z": 28,
+   "blocos": 1459
+  }
+ ],
+ "galeria": [
+  {
+   "arquivo": "/img/suburbio/house-001.webp",
+   "legenda": "HOUSE_001: Residência familiar de dois andares",
+   "largura": 900,
+   "altura": 560
+  },
+  {
+   "arquivo": "/img/suburbio/house-024.webp",
+   "legenda": "HOUSE_024: Casa cubo branco com balanço sobre a entrada",
+   "largura": 900,
+   "altura": 560
+  },
+  {
+   "arquivo": "/img/suburbio/house-025.webp",
+   "legenda": "HOUSE_025: Casa-pátio de concreto e madeira clara",
+   "largura": 900,
+   "altura": 560
+  },
+  {
+   "arquivo": "/img/suburbio/shop-001.webp",
+   "legenda": "SHOP_001: Mercadinho do Seu Zé",
+   "largura": 900,
+   "altura": 560
+  },
+  {
+   "arquivo": "/img/suburbio/spec-001.webp",
+   "legenda": "SPEC_001: Sobrado abandonado de luz acesa",
+   "largura": 900,
+   "altura": 560
+  },
+  {
+   "arquivo": "/img/suburbio/infra-006.webp",
+   "legenda": "INFRA_006: Cruzamento em X com faixas de pedestres",
+   "largura": 900,
+   "altura": 560
+  },
+  {
+   "arquivo": "/img/suburbio/postes.webp",
+   "legenda": "Postes LIGHT_001 a LIGHT_006",
+   "largura": 1200,
+   "altura": 575
+  }
+ ]
+}

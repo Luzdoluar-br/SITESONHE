@@ -1,0 +1,1 @@
+# O servidor só usa a biblioteca padrão do Python. Este arquivo existe para o Railway reconhecer o projeto como Python.

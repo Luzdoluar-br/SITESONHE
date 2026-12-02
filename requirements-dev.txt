@@ -1,0 +1,3 @@
+# Só para atualizar as imagens (tools/atualizar_dados.py) e rodar os testes.
+Pillow
+pytest

@@ -1,0 +1,130 @@
+{
+ "comandos": {
+  "publicos": [
+   {
+    "comando": "/casar aceitar",
+    "descricao": "Aceita um pedido de casamento pendente."
+   },
+   {
+    "comando": "/casar cancelar",
+    "descricao": "Cancela um pedido que você mandou."
+   },
+   {
+    "comando": "/casar divorciar",
+    "descricao": "Termina o seu casamento."
+   },
+   {
+    "comando": "/casar pedir",
+    "descricao": "Pede alguém em casamento (10.000 Statz de cada lado)."
+   },
+   {
+    "comando": "/daily",
+    "descricao": "Resgata os Statz do dia (de 50 a 150)."
+   },
+   {
+    "comando": "/inventario",
+    "descricao": "Vê o inventário do Minecraft de alguém vinculado (somente leitura)."
+   },
+   {
+    "comando": "/mines jogar",
+    "descricao": "Joga uma partida de Mines (tabuleiro 4x4, de 1 a 10 minas)."
+   },
+   {
+    "comando": "/perfil",
+    "descricao": "Mostra o seu perfil no SONHE: XP, Statz, amizade com a Madotsuki e casamento."
+   },
+   {
+    "comando": "/status",
+    "descricao": "Mostra se o servidor de Minecraft do SONHE está online."
+   },
+   {
+    "comando": "/vincular",
+    "descricao": "Liga a sua conta do Minecraft usando o código que você recebeu no jogo (`!vincular`)."
+   }
+  ],
+  "equipe": [
+   {
+    "comando": "/admin link",
+    "descricao": "Confirma o vínculo Minecraft de um membro."
+   },
+   {
+    "comando": "/admin resync",
+    "descricao": "Reenvia o rank/tag do Minecraft de um membro já vinculado."
+   },
+   {
+    "comando": "/admin unlink",
+    "descricao": "Remove o vínculo Minecraft de um membro."
+   },
+   {
+    "comando": "/ah-forcar-cancelar",
+    "descricao": "Cancela à força um anúncio problemático da Auction House."
+   },
+   {
+    "comando": "/ah-listar",
+    "descricao": "Lista os anúncios ativos na Auction House."
+   },
+   {
+    "comando": "/enviar_aceite",
+    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
+   },
+   {
+    "comando": "/enviar_diretrizes",
+    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
+   },
+   {
+    "comando": "/enviar_painel_tickets",
+    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
+   }
+  ]
+ },
+ "progressao": {
+  "xp": [
+   {
+    "xp": 0,
+    "cargo": "Recém-chegado"
+   },
+   {
+    "xp": 50,
+    "cargo": "Explorador"
+   },
+   {
+    "xp": 200,
+    "cargo": "Investigador"
+   },
+   {
+    "xp": 800,
+    "cargo": "Guardião de Passagens"
+   },
+   {
+    "xp": 3000,
+    "cargo": "Veterano da Expedição"
+   },
+   {
+    "xp": 10000,
+    "cargo": "Lenda do Sonhe"
+   }
+  ],
+  "amizade": [
+   {
+    "pontos": 0,
+    "nivel": "Desconhecidos"
+   },
+   {
+    "pontos": 10,
+    "nivel": "Conhecidos"
+   },
+   {
+    "pontos": 50,
+    "nivel": "Amigos"
+   },
+   {
+    "pontos": 150,
+    "nivel": "Amigos de verdade"
+   },
+   {
+    "pontos": 400,
+    "nivel": "Melhores amigos"
+   }
+  ]
+ }
+}

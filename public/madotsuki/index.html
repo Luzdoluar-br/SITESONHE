@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>A Madotsuki · SONHE</title>
+<meta name="description" content="A Madotsuki é a bot do SONHE: conversa, XP, Statz, Mines, casamento, tíquetes de Registro e a ligação entre Discord e Minecraft. Veja como ela fala e todos os comandos.">
+<meta name="theme-color" content="#17142a">
+<meta name="color-scheme" content="dark">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SONHE">
+<meta property="og:title" content="A Madotsuki · SONHE">
+<meta property="og:description" content="A Madotsuki é a bot do SONHE: conversa, XP, Statz, Mines, casamento, tíquetes de Registro e a ligação entre Discord e Minecraft. Veja como ela fala e todos os comandos.">
+<meta property="og:locale" content="pt_BR">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/site.css">
+<script src="/js/site.js" defer></script>
+</head>
+<body class="">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="miolo topo-linha">
+    <a class="marca" href="/" aria-label="SONHE, página inicial"><span class="marca-lua" aria-hidden="true"></span>SONHE</a>
+    <nav aria-label="Principal"><ul class="menu"><li><a href="/">Início</a></li><li><a href="/comunidade/">Comunidade</a></li><li><a href="/madotsuki/" aria-current="page">Madotsuki</a></li><li><a href="/suburbio/">Subúrbio</a></li><li><a href="/regras/">Regras</a></li><li><a href="/estado/">Estado</a></li></ul></nav>
+  </div>
+</header>
+<main id="conteudo">
+<section class="cabecalho-pagina">
+  <div class="miolo estreito">
+    <h1>A Madotsuki</h1>
+    <p class="lide">O «Sistema de Registro» do SONHE e também a voz que conversa. A personalidade dela fica num arquivo próprio, separado dos comandos, para ser ajustada sem mexer no resto.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo estreito">
+    <h2>Como ela fala</h2>
+    <ul class="lista">
+      <li>Mensagens <strong>curtas</strong>, às vezes fragmentadas. Ninguém manda parágrafo formatado no Discord.</li>
+      <li>O humor varia: tem dia bom e dia de saco cheio. Ela não é sempre solícita.</li>
+      <li><strong>Espelhamento:</strong> reflete um pouco o jeito de quem fala. Quem fala formal recebe respostas mais secas; quem fala solto, mais soltas.</li>
+      <li><strong>Autorrevelação seletiva:</strong> tem preferências e histórico próprios. Não é uma folha em branco.</li>
+      <li>Pequenos erros naturais de digitação, só de vez em quando.</li>
+      <li><strong>Escuta ativa:</strong> reage ao que foi dito antes de mudar de assunto.</li>
+    </ul>
+    <h3>Quando ela responde</h3>
+    <p>Quando alguém a <strong>menciona</strong>, <strong>responde</strong> a uma mensagem dela ou manda <strong>mensagem direta</strong>. A conversa usa um modelo de IA (a API da Anthropic). O histórico curto de cada conversa fica <strong>só na memória</strong> do bot e some quando ele reinicia.</p>
+    <h3>Amizade</h3>
+    <p>Cada troca de mensagem com ela soma <strong>2 pontos de amizade</strong>. O nível aparece no <code>/perfil</code>.</p>
+    <div class="tabela-rolagem"><table class=""><thead><tr><th scope="col">Pontos</th><th scope="col">Nível de amizade</th></tr></thead><tbody><tr><td>0</td><td>Desconhecidos</td></tr><tr><td>10</td><td>Conhecidos</td></tr><tr><td>50</td><td>Amigos</td></tr><tr><td>150</td><td>Amigos de verdade</td></tr><tr><td>400</td><td>Melhores amigos</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section class="secao secao-faixa">
+  <div class="miolo estreito">
+    <h2>Comandos</h2>
+    <p>Para todo mundo:</p>
+    <div class="tabela-rolagem"><table class=""><thead><tr><th scope="col">Comando</th><th scope="col">O que faz</th></tr></thead><tbody><tr><td><code>/casar aceitar</code></td><td>Aceita um pedido de casamento pendente.</td></tr><tr><td><code>/casar cancelar</code></td><td>Cancela um pedido que você mandou.</td></tr><tr><td><code>/casar divorciar</code></td><td>Termina o seu casamento.</td></tr><tr><td><code>/casar pedir</code></td><td>Pede alguém em casamento (10.000 Statz de cada lado).</td></tr><tr><td><code>/daily</code></td><td>Resgata os Statz do dia (de 50 a 150).</td></tr><tr><td><code>/inventario</code></td><td>Vê o inventário do Minecraft de alguém vinculado (somente leitura).</td></tr><tr><td><code>/mines jogar</code></td><td>Joga uma partida de Mines (tabuleiro 4x4, de 1 a 10 minas).</td></tr><tr><td><code>/perfil</code></td><td>Mostra o seu perfil no SONHE: XP, Statz, amizade com a Madotsuki e casamento.</td></tr><tr><td><code>/status</code></td><td>Mostra se o servidor de Minecraft do SONHE está online.</td></tr><tr><td><code>/vincular</code></td><td>Liga a sua conta do Minecraft usando o código que você recebeu no jogo (<code>!vincular</code>).</td></tr></tbody></table></div>
+    <p class="nota">Comandos de barra aparecem no Discord quando você digita <code>/</code>. O <code>!vincular</code> é digitado <strong>dentro do jogo</strong>.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo estreito">
+    <h2>Ligar a conta do Minecraft</h2>
+    <ol class="passos">
+      <li>No jogo, digite <code>!vincular</code>. O addon pede um código e mostra o código <strong>só para você</strong>.</li>
+      <li>No Discord, rode <code>/vincular</code> com o código. Ele vale <strong>15 minutos</strong> e só serve uma vez.</li>
+      <li>O vínculo é confirmado na hora. Se você tinha moedas no placar do jogo, elas são somadas <strong>uma única vez</strong> aos seus Statz.</li>
+    </ol>
+    <p>Depois disso, o <code>/inventario</code> mostra (só leitura) o inventário do Minecraft de quem estiver vinculado.</p>
+  </div>
+</section>
+
+<section class="secao secao-faixa">
+  <div class="miolo estreito">
+    <h2>Registro: pedir ajuda à equipe</h2>
+    <p>No canal <em>abrir-registro</em> há um painel para abrir um <strong>tíquete</strong> privado. Cada tipo vai para um cargo da equipe:</p>
+    <div class="tabela-rolagem"><table>
+      <thead><tr><th scope="col">Tipo</th><th scope="col">Quem atende</th></tr></thead>
+      <tbody>
+        <tr><td>Dúvida</td><td>Recepção</td></tr>
+        <tr><td>Problema no servidor</td><td>Guarda</td></tr>
+        <tr><td>Denúncia</td><td>Guarda</td></tr>
+        <tr><td>Recurso de punição</td><td>Direção</td></tr>
+      </tbody>
+    </table></div>
+    <ul class="lista">
+      <li>Cada pessoa pode ter <strong>um tíquete aberto</strong> por vez.</li>
+      <li>Se a equipe não responder em <strong>48 horas</strong>, o cargo responsável é avisado automaticamente.</li>
+      <li>Ao fechar, a transcrição vai para o canal de logs da equipe.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo estreito">
+    <h2>Só para a equipe</h2>
+    <div class="tabela-rolagem"><table class=""><thead><tr><th scope="col">Comando</th><th scope="col">O que faz</th></tr></thead><tbody><tr><td><code>/admin link</code></td><td>Confirma o vínculo Minecraft de um membro.</td></tr><tr><td><code>/admin resync</code></td><td>Reenvia o rank/tag do Minecraft de um membro já vinculado.</td></tr><tr><td><code>/admin unlink</code></td><td>Remove o vínculo Minecraft de um membro.</td></tr><tr><td><code>/ah-forcar-cancelar</code></td><td>Cancela à força um anúncio problemático da Auction House.</td></tr><tr><td><code>/ah-listar</code></td><td>Lista os anúncios ativos na Auction House.</td></tr><tr><td><code>/enviar_aceite</code></td><td>Posta a mensagem fixa do canal (uso único da equipe).</td></tr><tr><td><code>/enviar_diretrizes</code></td><td>Posta a mensagem fixa do canal (uso único da equipe).</td></tr><tr><td><code>/enviar_painel_tickets</code></td><td>Posta a mensagem fixa do canal (uso único da equipe).</td></tr></tbody></table></div>
+    <p class="nota">A Auction House (leilão) tem tabelas no banco e comandos de equipe, mas o desenho dela ainda é uma proposta aguardando aprovação.</p>
+  </div>
+</section>
+
+</main>
+<footer class="rodape">
+  <div class="miolo">
+    <p class="rodape-frase">Ninguém está com pressa aqui.</p>
+    <p class="rodape-pequeno">SONHE é uma comunidade independente. Este site é estático e não coleta dados de ninguém.
+      Código do <a href="https://github.com/Luzdoluar-br/SITESONHE" rel="noopener">site</a> e do <a href="https://github.com/Luzdoluar-br/SONHEMINE" rel="noopener">projeto</a> no GitHub.</p>
+  </div>
+</footer>
+</body>
+</html>

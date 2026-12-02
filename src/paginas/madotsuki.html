@@ -1,0 +1,76 @@
+<!--pagina {"rota":"/madotsuki/","titulo":"A Madotsuki","descricao":"A Madotsuki é a bot do SONHE: conversa, XP, Statz, Mines, casamento, tíquetes de Registro e a ligação entre Discord e Minecraft. Veja como ela fala e todos os comandos.","menu":"Madotsuki"}-->
+<section class="cabecalho-pagina">
+  <div class="miolo estreito">
+    <h1>A Madotsuki</h1>
+    <p class="lide">O «Sistema de Registro» do SONHE e também a voz que conversa. A personalidade dela fica num arquivo próprio, separado dos comandos, para ser ajustada sem mexer no resto.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo estreito">
+    <h2>Como ela fala</h2>
+    <ul class="lista">
+      <li>Mensagens <strong>curtas</strong>, às vezes fragmentadas. Ninguém manda parágrafo formatado no Discord.</li>
+      <li>O humor varia: tem dia bom e dia de saco cheio. Ela não é sempre solícita.</li>
+      <li><strong>Espelhamento:</strong> reflete um pouco o jeito de quem fala. Quem fala formal recebe respostas mais secas; quem fala solto, mais soltas.</li>
+      <li><strong>Autorrevelação seletiva:</strong> tem preferências e histórico próprios. Não é uma folha em branco.</li>
+      <li>Pequenos erros naturais de digitação, só de vez em quando.</li>
+      <li><strong>Escuta ativa:</strong> reage ao que foi dito antes de mudar de assunto.</li>
+    </ul>
+    <h3>Quando ela responde</h3>
+    <p>Quando alguém a <strong>menciona</strong>, <strong>responde</strong> a uma mensagem dela ou manda <strong>mensagem direta</strong>. A conversa usa um modelo de IA (a API da Anthropic). O histórico curto de cada conversa fica <strong>só na memória</strong> do bot e some quando ele reinicia.</p>
+    <h3>Amizade</h3>
+    <p>Cada troca de mensagem com ela soma <strong>2 pontos de amizade</strong>. O nível aparece no <code>/perfil</code>.</p>
+    {{@amizade}}
+  </div>
+</section>
+
+<section class="secao secao-faixa">
+  <div class="miolo estreito">
+    <h2>Comandos</h2>
+    <p>Para todo mundo:</p>
+    {{@comandos_publicos}}
+    <p class="nota">Comandos de barra aparecem no Discord quando você digita <code>/</code>. O <code>!vincular</code> é digitado <strong>dentro do jogo</strong>.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo estreito">
+    <h2>Ligar a conta do Minecraft</h2>
+    <ol class="passos">
+      <li>No jogo, digite <code>!vincular</code>. O addon pede um código e mostra o código <strong>só para você</strong>.</li>
+      <li>No Discord, rode <code>/vincular</code> com o código. Ele vale <strong>15 minutos</strong> e só serve uma vez.</li>
+      <li>O vínculo é confirmado na hora. Se você tinha moedas no placar do jogo, elas são somadas <strong>uma única vez</strong> aos seus Statz.</li>
+    </ol>
+    <p>Depois disso, o <code>/inventario</code> mostra (só leitura) o inventário do Minecraft de quem estiver vinculado.</p>
+  </div>
+</section>
+
+<section class="secao secao-faixa">
+  <div class="miolo estreito">
+    <h2>Registro: pedir ajuda à equipe</h2>
+    <p>No canal <em>abrir-registro</em> há um painel para abrir um <strong>tíquete</strong> privado. Cada tipo vai para um cargo da equipe:</p>
+    <div class="tabela-rolagem"><table>
+      <thead><tr><th scope="col">Tipo</th><th scope="col">Quem atende</th></tr></thead>
+      <tbody>
+        <tr><td>Dúvida</td><td>Recepção</td></tr>
+        <tr><td>Problema no servidor</td><td>Guarda</td></tr>
+        <tr><td>Denúncia</td><td>Guarda</td></tr>
+        <tr><td>Recurso de punição</td><td>Direção</td></tr>
+      </tbody>
+    </table></div>
+    <ul class="lista">
+      <li>Cada pessoa pode ter <strong>um tíquete aberto</strong> por vez.</li>
+      <li>Se a equipe não responder em <strong>48 horas</strong>, o cargo responsável é avisado automaticamente.</li>
+      <li>Ao fechar, a transcrição vai para o canal de logs da equipe.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="miolo estreito">
+    <h2>Só para a equipe</h2>
+    {{@comandos_equipe}}
+    <p class="nota">A Auction House (leilão) tem tabelas no banco e comandos de equipe, mas o desenho dela ainda é uma proposta aguardando aprovação.</p>
+  </div>
+</section>
