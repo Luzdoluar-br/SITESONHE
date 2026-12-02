@@ -44,6 +44,18 @@
   ],
   "equipe": [
    {
+    "comando": "!enviar_aceite",
+    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
+   },
+   {
+    "comando": "!enviar_diretrizes",
+    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
+   },
+   {
+    "comando": "!enviar_painel_tickets",
+    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
+   },
+   {
     "comando": "/admin link",
     "descricao": "Confirma o vínculo Minecraft de um membro."
    },
@@ -62,18 +74,6 @@
    {
     "comando": "/ah-listar",
     "descricao": "Lista os anúncios ativos na Auction House."
-   },
-   {
-    "comando": "/enviar_aceite",
-    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
-   },
-   {
-    "comando": "/enviar_diretrizes",
-    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
-   },
-   {
-    "comando": "/enviar_painel_tickets",
-    "descricao": "Posta a mensagem fixa do canal (uso único da equipe)."
    }
   ]
  },

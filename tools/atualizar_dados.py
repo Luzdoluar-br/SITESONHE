@@ -83,6 +83,8 @@ def comandos() -> dict:
     for _, _, cmds in mapa_de_modulos(SONHEMINE / "bot" / "cogs"):
         for nome, desc in cmds:
             if nome in SO_EQUIPE or limpar(desc).startswith("[Staff]"):
+                if nome in SO_EQUIPE:
+                    nome = "!" + nome[1:]  # são comandos de prefixo (`!`), não de barra
                 equipe.append({"comando": nome, "descricao": limpar(desc).replace("[Staff]", "").strip() or "Posta a mensagem fixa do canal (uso único da equipe)."})
             else:
                 publicos.append({"comando": nome, "descricao": DESCRICOES.get(nome) or limpar(desc)})
