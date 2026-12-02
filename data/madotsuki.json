@@ -74,6 +74,10 @@
    {
     "comando": "/ah-listar",
     "descricao": "Lista os anúncios ativos na Auction House."
+   },
+   {
+    "comando": "/setup",
+    "descricao": "Painel de configuração (Direção): diagnóstico e painéis fixos."
    }
   ]
  },
