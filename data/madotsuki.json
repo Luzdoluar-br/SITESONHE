@@ -2,6 +2,10 @@
  "comandos": {
   "publicos": [
    {
+    "comando": "/ajuda",
+    "descricao": "Mostra os comandos da Madotsuki e onde ir no servidor."
+   },
+   {
     "comando": "/casar aceitar",
     "descricao": "Aceita um pedido de casamento pendente."
    },
@@ -20,6 +24,10 @@
    {
     "comando": "/daily",
     "descricao": "Resgata os Statz do dia (de 50 a 150)."
+   },
+   {
+    "comando": "/esquecer",
+    "descricao": "Apaga tudo o que a Madotsuki guardou das suas conversas com ela."
    },
    {
     "comando": "/inventario",

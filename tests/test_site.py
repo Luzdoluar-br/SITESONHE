@@ -130,8 +130,11 @@ def test_politica_de_conteudo():
 def test_honestidade_do_suburbio():
     html = (PUBLIC / "suburbio" / "index.html").read_text(encoding="utf-8")
     assert "Nada foi testado dentro do Minecraft ainda" in html
-    assert "23 de 300" in html
+    import json
+    sub = json.loads((RAIZ / "data" / "suburbio.json").read_text(encoding="utf-8"))
+    assert f'{sub["atual"]} de {sub["meta"]}' in html          # o número vem do dado, nunca fixo no teste
     assert "não prints do jogo" in html
+    assert f'<strong>{sub["meta"] - sub["atual"]} estruturas</strong>' in html   # "faltam N" também bate com o dado
 
 
 def test_dados_batem_com_a_tabela():
@@ -201,3 +204,22 @@ def test_servidor_saude(porta):
     assert r.status == 200 and corpo == b"ok"
     r, corpo = pedir(porta, "/saude", "HEAD")
     assert r.status == 200 and corpo == b""
+
+
+def test_placas_do_suburbio_vem_das_estruturas():
+    """A seção de placas da página inicial usa só o texto que já está nas placas das estruturas (nada de lore novo)."""
+    import json
+    sub = json.loads((RAIZ / "data" / "suburbio.json").read_text(encoding="utf-8"))
+    html = (PUBLIC / "index.html").read_text(encoding="utf-8")
+    com_placa = [e for e in sub["estruturas"] if e["estranheza"] >= 1 and e["placa"]]
+    assert com_placa, "deveria haver ao menos uma estrutura com placa de estranheza >= 1"
+    for e in com_placa:
+        assert e["id"] in html
+        for linha in e["placa"]:
+            assert linha in html
+
+
+def test_heroi_existe_e_e_leve():
+    img = PUBLIC / "img" / "heroi.webp"
+    assert img.is_file()
+    assert img.stat().st_size < 200_000          # fundo da página inicial: tem que ser leve

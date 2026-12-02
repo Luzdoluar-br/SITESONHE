@@ -1,6 +1,6 @@
 {
  "meta": 300,
- "atual": 23,
+ "atual": 38,
  "categorias": [
   {
    "nome": "RESIDÊNCIAS",
@@ -39,17 +39,17 @@
   },
   {
    "nome": "MOBILIÁRIO URBANO",
-   "atual": 0,
+   "atual": 6,
    "meta": 25
   },
   {
    "nome": "VEGETAÇÃO",
-   "atual": 0,
+   "atual": 5,
    "meta": 35
   },
   {
    "nome": "ELEMENTOS COMPLEMENTARES",
-   "atual": 0,
+   "atual": 4,
    "meta": 15
   },
   {
@@ -68,7 +68,13 @@
    "x": 26,
    "y": 13,
    "z": 30,
-   "blocos": 1703
+   "blocos": 1703,
+   "estranheza": 0,
+   "placa": [
+    "Casa familiar",
+    "Sobrado 2 pisos",
+    "com garagem"
+   ]
   },
   {
    "id": "HOUSE_002",
@@ -79,7 +85,13 @@
    "x": 26,
    "y": 14,
    "z": 28,
-   "blocos": 1021
+   "blocos": 1021,
+   "estranheza": 0,
+   "placa": [
+    "Casa azul",
+    "Terrea c/",
+    "varanda"
+   ]
   },
   {
    "id": "HOUSE_024",
@@ -90,7 +102,13 @@
    "x": 32,
    "y": 12,
    "z": 34,
-   "blocos": 2409
+   "blocos": 2409,
+   "estranheza": 0,
+   "placa": [
+    "Casa Cubo",
+    "Balanco branco",
+    "Garagem e deck"
+   ]
   },
   {
    "id": "HOUSE_025",
@@ -101,7 +119,13 @@
    "x": 36,
    "y": 12,
    "z": 34,
-   "blocos": 2650
+   "blocos": 2650,
+   "estranheza": 1,
+   "placa": [
+    "Casa-patio",
+    "Concreto e",
+    "madeira clara"
+   ]
   },
   {
    "id": "SHOP_001",
@@ -112,7 +136,13 @@
    "x": 30,
    "y": 13,
    "z": 26,
-   "blocos": 2288
+   "blocos": 2288,
+   "estranheza": 0,
+   "placa": [
+    "Mercadinho",
+    "Seu Ze",
+    "Fiado nao"
+   ]
   },
   {
    "id": "INFRA_001",
@@ -123,7 +153,13 @@
    "x": 16,
    "y": 6,
    "z": 16,
-   "blocos": 127
+   "blocos": 127,
+   "estranheza": 0,
+   "placa": [
+    "Rua local",
+    "Leste-Oeste",
+    "Pista z 4-12"
+   ]
   },
   {
    "id": "INFRA_006",
@@ -134,7 +170,13 @@
    "x": 16,
    "y": 2,
    "z": 16,
-   "blocos": 44
+   "blocos": 44,
+   "estranheza": 0,
+   "placa": [
+    "Cruzamento X",
+    "4 bocas",
+    "Faixas"
+   ]
   },
   {
    "id": "INFRA_007",
@@ -145,7 +187,13 @@
    "x": 16,
    "y": 2,
    "z": 16,
-   "blocos": 73
+   "blocos": 73,
+   "estranheza": 0,
+   "placa": [
+    "Cruzamento T",
+    "Ramal sul",
+    "Pista z 4-12"
+   ]
   },
   {
    "id": "INFRA_008",
@@ -156,7 +204,13 @@
    "x": 16,
    "y": 2,
    "z": 16,
-   "blocos": 102
+   "blocos": 102,
+   "estranheza": 0,
+   "placa": [
+    "Esquina L",
+    "Oeste-Sul",
+    "Rampa"
+   ]
   },
   {
    "id": "LIGHT_001",
@@ -167,7 +221,13 @@
    "x": 7,
    "y": 12,
    "z": 7,
-   "blocos": 24
+   "blocos": 24,
+   "estranheza": 0,
+   "placa": [
+    "Poste ganso",
+    "Ferro fundido",
+    "com lanterna"
+   ]
   },
   {
    "id": "LIGHT_002",
@@ -178,7 +238,13 @@
    "x": 7,
    "y": 12,
    "z": 7,
-   "blocos": 36
+   "blocos": 36,
+   "estranheza": 0,
+   "placa": [
+    "Poste lampiao",
+    "Madeira e vidro",
+    "lanterna dentro"
+   ]
   },
   {
    "id": "LIGHT_003",
@@ -189,7 +255,13 @@
    "x": 11,
    "y": 11,
    "z": 7,
-   "blocos": 31
+   "blocos": 31,
+   "estranheza": 0,
+   "placa": [
+    "Poste duplo",
+    "Carvalho escuro",
+    "2 lanternas"
+   ]
   },
   {
    "id": "LIGHT_004",
@@ -200,7 +272,13 @@
    "x": 9,
    "y": 11,
    "z": 7,
-   "blocos": 25
+   "blocos": 25,
+   "estranheza": 1,
+   "placa": [
+    "Poste moderno",
+    "Concreto cinza",
+    "acende de dia"
+   ]
   },
   {
    "id": "LIGHT_005",
@@ -211,7 +289,13 @@
    "x": 9,
    "y": 4,
    "z": 9,
-   "blocos": 20
+   "blocos": 20,
+   "estranheza": 0,
+   "placa": [
+    "Balizadores",
+    "Luz de jardim",
+    "5 pontos baixos"
+   ]
   },
   {
    "id": "LIGHT_006",
@@ -222,7 +306,13 @@
    "x": 11,
    "y": 13,
    "z": 7,
-   "blocos": 48
+   "blocos": 48,
+   "estranheza": 0,
+   "placa": [
+    "Poste de rede",
+    "Fios e transf.",
+    "madeira"
+   ]
   },
   {
    "id": "ARCH_001",
@@ -233,7 +323,13 @@
    "x": 20,
    "y": 12,
    "z": 8,
-   "blocos": 329
+   "blocos": 329,
+   "estranheza": 0,
+   "placa": [
+    "Muro de tijolo",
+    "com pilares",
+    "Painel azulejo"
+   ]
   },
   {
    "id": "ARCH_002",
@@ -244,7 +340,13 @@
    "x": 22,
    "y": 7,
    "z": 8,
-   "blocos": 241
+   "blocos": 241,
+   "estranheza": 0,
+   "placa": [
+    "Muro de reboco",
+    "com telhinha",
+    "Portinha azul"
+   ]
   },
   {
    "id": "ARCH_003",
@@ -255,7 +357,13 @@
    "x": 20,
    "y": 9,
    "z": 9,
-   "blocos": 284
+   "blocos": 284,
+   "estranheza": 0,
+   "placa": [
+    "Muro de pedra",
+    "seca c/ degrau",
+    "Passadico"
+   ]
   },
   {
    "id": "ARCH_004",
@@ -266,7 +374,268 @@
    "x": 20,
    "y": 7,
    "z": 8,
-   "blocos": 206
+   "blocos": 206,
+   "estranheza": 0,
+   "placa": [
+    "Muro cobogo",
+    "terracota",
+    "3 paineis"
+   ]
+  },
+  {
+   "id": "FURN_001",
+   "nome": "Banco de praça de ripas",
+   "categoria": "MOBILIÁRIO URBANO",
+   "subcategoria": "Banco",
+   "uso": "INDIVIDUAL",
+   "x": 9,
+   "y": 3,
+   "z": 8,
+   "blocos": 21,
+   "estranheza": 0,
+   "placa": [
+    "Banco ripado",
+    "Abeto e ferro",
+    "Para 3 pessoas"
+   ]
+  },
+  {
+   "id": "FURN_002",
+   "nome": "Ponto de ônibus coberto",
+   "categoria": "MOBILIÁRIO URBANO",
+   "subcategoria": "Abrigo",
+   "uso": "INDIVIDUAL",
+   "x": 14,
+   "y": 6,
+   "z": 9,
+   "blocos": 98,
+   "estranheza": 0,
+   "placa": [
+    "Ponto de onibus",
+    "Abrigo coberto",
+    "Banco, lampiao"
+   ]
+  },
+  {
+   "id": "FURN_003",
+   "nome": "Telefone público (orelhão)",
+   "categoria": "MOBILIÁRIO URBANO",
+   "subcategoria": "Telefone",
+   "uso": "INDIVIDUAL",
+   "x": 9,
+   "y": 6,
+   "z": 8,
+   "blocos": 30,
+   "estranheza": 0,
+   "placa": [
+    "Orelhao",
+    "Concha vermelha",
+    "Luz acesa"
+   ]
+  },
+  {
+   "id": "FURN_004",
+   "nome": "Caixa de correio de rua",
+   "categoria": "MOBILIÁRIO URBANO",
+   "subcategoria": "Correio",
+   "uso": "INDIVIDUAL",
+   "x": 9,
+   "y": 6,
+   "z": 7,
+   "blocos": 22,
+   "estranheza": 0,
+   "placa": [
+    "Correio",
+    "Pilar azul",
+    "Coleta carta"
+   ]
+  },
+  {
+   "id": "FURN_005",
+   "nome": "Bebedouro de coluna",
+   "categoria": "MOBILIÁRIO URBANO",
+   "subcategoria": "Bebedouro",
+   "uso": "INDIVIDUAL",
+   "x": 9,
+   "y": 4,
+   "z": 8,
+   "blocos": 13,
+   "estranheza": 0,
+   "placa": [
+    "Bebedouro",
+    "Coluna de pedra",
+    "Agua e bacia"
+   ]
+  },
+  {
+   "id": "FURN_006",
+   "nome": "Lixeira dupla de calçada",
+   "categoria": "MOBILIÁRIO URBANO",
+   "subcategoria": "Lixeira",
+   "uso": "INDIVIDUAL",
+   "x": 9,
+   "y": 3,
+   "z": 7,
+   "blocos": 10,
+   "estranheza": 0,
+   "placa": [
+    "Lixeira",
+    "Comum e azul",
+    "Tampa de ferro"
+   ]
+  },
+  {
+   "id": "VEG_001",
+   "nome": "Carvalho de rua",
+   "categoria": "VEGETAÇÃO",
+   "subcategoria": "Árvore",
+   "uso": "INDIVIDUAL",
+   "x": 15,
+   "y": 12,
+   "z": 15,
+   "blocos": 347,
+   "estranheza": 0,
+   "placa": [
+    "Carvalho",
+    "Tronco duplo",
+    "Sombra larga"
+   ]
+  },
+  {
+   "id": "VEG_002",
+   "nome": "Ipê amarelo",
+   "categoria": "VEGETAÇÃO",
+   "subcategoria": "Árvore",
+   "uso": "INDIVIDUAL",
+   "x": 13,
+   "y": 13,
+   "z": 13,
+   "blocos": 221,
+   "estranheza": 0,
+   "placa": [
+    "Ipe amarelo",
+    "Copa dourada",
+    "Petalas no chao"
+   ]
+  },
+  {
+   "id": "VEG_003",
+   "nome": "Ipê rosa",
+   "categoria": "VEGETAÇÃO",
+   "subcategoria": "Árvore",
+   "uso": "INDIVIDUAL",
+   "x": 13,
+   "y": 15,
+   "z": 13,
+   "blocos": 147,
+   "estranheza": 0,
+   "placa": [
+    "Ipe rosa",
+    "Copa estreita",
+    "Petalas rosa"
+   ]
+  },
+  {
+   "id": "VEG_004",
+   "nome": "Cerejeira de calçada",
+   "categoria": "VEGETAÇÃO",
+   "subcategoria": "Árvore",
+   "uso": "INDIVIDUAL",
+   "x": 15,
+   "y": 10,
+   "z": 15,
+   "blocos": 164,
+   "estranheza": 0,
+   "placa": [
+    "Cerejeira",
+    "3 andares",
+    "Cerca de pe"
+   ]
+  },
+  {
+   "id": "VEG_005",
+   "nome": "Mangueira de quintal",
+   "categoria": "VEGETAÇÃO",
+   "subcategoria": "Árvore",
+   "uso": "INDIVIDUAL",
+   "x": 15,
+   "y": 10,
+   "z": 15,
+   "blocos": 514,
+   "estranheza": 0,
+   "placa": [
+    "Mangueira",
+    "Copa baixa",
+    "Toco de banco"
+   ]
+  },
+  {
+   "id": "AUX_001",
+   "nome": "Varal de quintal",
+   "categoria": "ELEMENTOS COMPLEMENTARES",
+   "subcategoria": "Varal",
+   "uso": "INDIVIDUAL",
+   "x": 14,
+   "y": 6,
+   "z": 9,
+   "blocos": 47,
+   "estranheza": 1,
+   "placa": [
+    "Varal",
+    "3 lencois",
+    "Todos brancos"
+   ]
+  },
+  {
+   "id": "AUX_002",
+   "nome": "Balanço de quintal",
+   "categoria": "ELEMENTOS COMPLEMENTARES",
+   "subcategoria": "Brinquedo",
+   "uso": "INDIVIDUAL",
+   "x": 14,
+   "y": 5,
+   "z": 10,
+   "blocos": 80,
+   "estranheza": 0,
+   "placa": [
+    "Balanco",
+    "2 assentos",
+    "Cerca e elo"
+   ]
+  },
+  {
+   "id": "AUX_003",
+   "nome": "Casinha de cachorro",
+   "categoria": "ELEMENTOS COMPLEMENTARES",
+   "subcategoria": "Casinha",
+   "uso": "INDIVIDUAL",
+   "x": 10,
+   "y": 5,
+   "z": 9,
+   "blocos": 58,
+   "estranheza": 0,
+   "placa": [
+    "Casinha",
+    "Abeto e telha",
+    "Cama vermelha"
+   ]
+  },
+  {
+   "id": "AUX_004",
+   "nome": "Caixa d'água elevada",
+   "categoria": "ELEMENTOS COMPLEMENTARES",
+   "subcategoria": "Caixa d'água",
+   "uso": "INDIVIDUAL",
+   "x": 11,
+   "y": 12,
+   "z": 11,
+   "blocos": 156,
+   "estranheza": 0,
+   "placa": [
+    "Caixa d'agua",
+    "Torre elevada",
+    "Escada de mao"
+   ]
   },
   {
    "id": "SPEC_001",
@@ -277,7 +646,13 @@
    "x": 30,
    "y": 13,
    "z": 30,
-   "blocos": 1976
+   "blocos": 1976,
+   "estranheza": 1,
+   "placa": [
+    "Casa 41",
+    "Sem moradores",
+    "luz acesa"
+   ]
   },
   {
    "id": "SPEC_002",
@@ -288,7 +663,13 @@
    "x": 30,
    "y": 14,
    "z": 28,
-   "blocos": 1671
+   "blocos": 1671,
+   "estranheza": 1,
+   "placa": [
+    "Casa Varanda",
+    "Fechada desde",
+    "o verao"
+   ]
   },
   {
    "id": "SPEC_003",
@@ -299,7 +680,13 @@
    "x": 28,
    "y": 15,
    "z": 28,
-   "blocos": 1702
+   "blocos": 1702,
+   "estranheza": 1,
+   "placa": [
+    "Chale do Lago",
+    "Cobertos pelo",
+    "tempo"
+   ]
   },
   {
    "id": "SPEC_004",
@@ -310,7 +697,13 @@
    "x": 34,
    "y": 10,
    "z": 28,
-   "blocos": 1459
+   "blocos": 1459,
+   "estranheza": 2,
+   "placa": [
+    "Bangalo Rosa",
+    "O carro ficou",
+    "na garagem"
+   ]
   }
  ],
  "galeria": [
@@ -355,6 +748,24 @@
    "legenda": "Postes LIGHT_001 a LIGHT_006",
    "largura": 1200,
    "altura": 575
+  },
+  {
+   "arquivo": "/img/suburbio/veg-004.webp",
+   "legenda": "VEG_004: Cerejeira de calçada",
+   "largura": 900,
+   "altura": 560
+  },
+  {
+   "arquivo": "/img/suburbio/aux-004.webp",
+   "legenda": "AUX_004: Caixa d'água elevada",
+   "largura": 900,
+   "altura": 560
+  },
+  {
+   "arquivo": "/img/suburbio/furn-003.webp",
+   "legenda": "FURN_003: Telefone público (orelhão)",
+   "largura": 900,
+   "altura": 560
   }
  ]
 }

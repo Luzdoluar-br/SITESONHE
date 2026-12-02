@@ -103,7 +103,33 @@ def bloco_total(sub: dict, **_: object) -> str:
     return f'{sub["atual"]} de {sub["meta"]}'
 
 
+def bloco_faltam(sub: dict, **_: object) -> str:
+    return str(sub["meta"] - sub["atual"])
+
+
+def bloco_categorias_vazias(sub: dict, **_: object) -> str:
+    """Frase com as categorias que ainda não têm nenhuma estrutura (sai do dado; nunca fica velha)."""
+    vazias = [c["nome"].lower() for c in sub["categorias"] if c["atual"] == 0]
+    if not vazias:
+        return "Todas as categorias já têm pelo menos uma estrutura."
+    lista = vazias[0] if len(vazias) == 1 else ", ".join(vazias[:-1]) + " e " + vazias[-1]
+    verbo = "ainda está vazia" if len(vazias) == 1 else "ainda estão vazias"
+    return f"{'A categoria' if len(vazias) == 1 else 'As categorias'} de {esc(lista)} {verbo}."
+
+
+def bloco_placas(sub: dict, **_: object) -> str:
+    """Placas reais de estruturas com estranheza >= 1: o texto que está na placa de cada lote, sem explicação nenhuma."""
+    achadas = [e for e in sub["estruturas"] if e.get("estranheza", 0) >= 1 and e.get("placa")]
+    itens = []
+    for e in achadas:
+        linhas = "".join(f"<span>{esc(l)}</span>" for l in e["placa"])
+        itens.append(f'<li><figure class="placa"><figcaption class="placa-id">{esc(e["id"])}</figcaption>'
+                     f'<p class="placa-texto">{linhas}</p></figure></li>')
+    return '<ul class="placas">' + "".join(itens) + "</ul>"
+
+
 BLOCOS = {
+    "faltam": bloco_faltam, "categorias_vazias": bloco_categorias_vazias, "placas": bloco_placas,
     "botao_discord": bloco_botao_discord, "como_entrar": bloco_como_entrar,
     "comandos_publicos": bloco_comandos_publicos, "comandos_equipe": bloco_comandos_equipe,
     "niveis_xp": bloco_niveis_xp, "amizade": bloco_amizade,
